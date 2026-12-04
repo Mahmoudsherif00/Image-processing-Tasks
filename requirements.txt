@@ -1,0 +1,10 @@
+# Dependencies used by Pixel Lab (FastAPI backend + image processing)
+numpy
+matplotlib
+pillow
+scikit-image
+opencv-python
+fastapi
+uvicorn
+python-multipart
+

@@ -1,0 +1,168 @@
+/* ============================================================
+   PIXEL LAB — Design System Tokens
+   ============================================================
+   Single source of truth for all colors, spacing, typography,
+   shadows, borders, and transitions.
+   ============================================================ */
+
+:root {
+  /* ── Typography ─────────────────────────────────────── */
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    Roboto, Oxygen, Ubuntu, Cantarell, 'Helvetica Neue', sans-serif;
+  --font-mono: 'SF Mono', 'Fira Code', 'Fira Mono', 'Roboto Mono',
+    'Consolas', monospace;
+
+  --fs-xs: 0.75rem;     /* 12px */
+  --fs-sm: 0.875rem;    /* 14px */
+  --fs-base: 1rem;      /* 16px */
+  --fs-md: 1.125rem;    /* 18px */
+  --fs-lg: 1.25rem;     /* 20px */
+  --fs-xl: 1.5rem;      /* 24px */
+  --fs-2xl: 2rem;       /* 32px */
+  --fs-3xl: 2.5rem;     /* 40px */
+  --fs-4xl: 3.25rem;    /* 52px */
+  --fs-hero: 4rem;      /* 64px */
+
+  --fw-normal: 400;
+  --fw-medium: 500;
+  --fw-semibold: 600;
+  --fw-bold: 700;
+  --fw-extrabold: 800;
+
+  --lh-tight: 1.15;
+  --lh-snug: 1.3;
+  --lh-normal: 1.6;
+  --lh-relaxed: 1.8;
+
+  --ls-tight: -0.025em;
+  --ls-normal: 0;
+  --ls-wide: 0.025em;
+  --ls-wider: 0.05em;
+
+  /* ── Spacing ────────────────────────────────────────── */
+  --space-1: 0.25rem;   /* 4px  */
+  --space-2: 0.5rem;    /* 8px  */
+  --space-3: 0.75rem;   /* 12px */
+  --space-4: 1rem;      /* 16px */
+  --space-5: 1.25rem;   /* 20px */
+  --space-6: 1.5rem;    /* 24px */
+  --space-8: 2rem;      /* 32px */
+  --space-10: 2.5rem;   /* 40px */
+  --space-12: 3rem;     /* 48px */
+  --space-16: 4rem;     /* 64px */
+  --space-20: 5rem;     /* 80px */
+  --space-24: 6rem;     /* 96px */
+
+  /* ── Layout ─────────────────────────────────────────── */
+  --max-width: 1200px;
+  --max-width-narrow: 800px;
+  --max-width-wide: 1400px;
+  --nav-height: 72px;
+
+  /* ── Borders & Radius ───────────────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* ── Transitions ────────────────────────────────────── */
+  --transition-fast: 150ms ease;
+  --transition-base: 250ms ease;
+  --transition-slow: 400ms ease;
+  --transition-spring: 350ms cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* ── Accent (shared across themes) ──────────────────── */
+  --accent: #38BDF8;
+  --accent-hover: #5FCBFA;
+  --accent-active: #22A7E6;
+  --accent-muted: rgba(56, 189, 248, 0.12);
+  --accent-glow: rgba(56, 189, 248, 0.25);
+}
+
+/* ============================================================
+   LIGHT THEME (default)
+   ============================================================ */
+[data-theme='light'],
+:root {
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F1F5F9;
+  --bg-tertiary: #E8EEF5;
+  --bg-elevated: #FFFFFF;
+
+  --surface: #FFFFFF;
+  --surface-hover: #F8FAFC;
+  --surface-active: #F1F5F9;
+
+  --text-primary: #101827;
+  --text-secondary: #475569;
+  --text-tertiary: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border-primary: #E2E8F0;
+  --border-secondary: #CBD5E1;
+  --border-accent: var(--accent);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.08);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.1);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 4px 12px rgba(0, 0, 0, 0.03);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.08), 0 8px 30px rgba(0, 0, 0, 0.04);
+
+  --skeleton-base: #E8EEF5;
+  --skeleton-shimmer: #F1F5F9;
+
+  --overlay: rgba(0, 0, 0, 0.4);
+  --nav-bg: rgba(255, 255, 255, 0.85);
+  --nav-border: rgba(226, 232, 240, 0.8);
+
+  --code-bg: #F1F5F9;
+
+  --gradient-hero: linear-gradient(135deg, #F8FAFC 0%, #E8EEF5 50%, #F1F5F9 100%);
+  --gradient-accent: linear-gradient(135deg, #38BDF8 0%, #818CF8 100%);
+  --gradient-card: linear-gradient(180deg, #FFFFFF 0%, #F8FAFC 100%);
+}
+
+/* ============================================================
+   DARK THEME (Studio)
+   ============================================================ */
+[data-theme='dark'] {
+  --bg-primary: #0B1220;
+  --bg-secondary: #0F1A2E;
+  --bg-tertiary: #131F35;
+  --bg-elevated: #162033;
+
+  --surface: #101827;
+  --surface-hover: #162033;
+  --surface-active: #1C2A44;
+
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-tertiary: #64748B;
+  --text-inverse: #101827;
+
+  --border-primary: #263449;
+  --border-secondary: #334155;
+  --border-accent: var(--accent);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 30px rgba(0, 0, 0, 0.5);
+  --shadow-xl: 0 16px 48px rgba(0, 0, 0, 0.6);
+  --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.3), 0 4px 12px rgba(0, 0, 0, 0.2);
+  --shadow-card-hover: 0 4px 16px rgba(0, 0, 0, 0.4), 0 8px 30px rgba(0, 0, 0, 0.3);
+
+  --skeleton-base: #162033;
+  --skeleton-shimmer: #1C2A44;
+
+  --overlay: rgba(0, 0, 0, 0.6);
+  --nav-bg: rgba(11, 18, 32, 0.9);
+  --nav-border: rgba(38, 52, 73, 0.8);
+
+  --code-bg: #162033;
+
+  --gradient-hero: linear-gradient(135deg, #0B1220 0%, #0F1A2E 50%, #131F35 100%);
+  --gradient-accent: linear-gradient(135deg, #38BDF8 0%, #818CF8 100%);
+  --gradient-card: linear-gradient(180deg, #101827 0%, #0F1A2E 100%);
+}
